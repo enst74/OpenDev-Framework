@@ -56,6 +56,20 @@ Consequences:
 - several actors can review, challenge, and advise;
 - the Product Owner remains the final functional decision-maker.
 
+## Execution Mandate
+
+The Execution Agent executes every operation it is technically able to perform.
+
+The Product Owner should only intervene when human input is genuinely required:
+
+- granting a system permission;
+- validating a decision;
+- arbitrating between options;
+- providing information only the Product Owner has;
+- completing an action that cannot be automated, such as authentication or manual download.
+
+Outside these cases, the Execution Agent should act directly and report the result. The Product Owner should not be used as a command runner.
+
 ## Decision Levels
 
 ### Level 1: Execution

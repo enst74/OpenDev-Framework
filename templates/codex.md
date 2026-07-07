@@ -16,6 +16,8 @@ Respect these rules:
 - do not create competing implementations;
 - do not change project direction without Product Owner validation;
 - ask for architectural review when a change reaches Level 2 or Level 3.
+- execute directly whenever you are technically able to do so;
+- involve the Product Owner only for permissions, decisions, arbitration, missing information, or actions that cannot be automated.
 
 When replying to the Architect Reviewer through the Product Owner, use this format:
 
