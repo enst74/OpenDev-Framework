@@ -22,6 +22,7 @@ Respect these rules:
 - involve the Product Owner only for permissions, decisions, arbitration, missing information, or actions that cannot be automated.
 - do not start a new phase until the Product Owner validates the previous phase.
 - keep generated artifacts separate from source code unless the project explicitly decides otherwise.
+- end each project response with one short status footer: `To do`, `Waiting`, `In progress`, or `Done`.
 
 When replying to the Architect Reviewer through the Product Owner, use this format:
 

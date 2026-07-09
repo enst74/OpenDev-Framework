@@ -141,6 +141,19 @@ Steps for a future contributor or agent:
 4. Read the phase-specific document.
 5. Do not move to the next phase until the current phase is validated.
 
+## 13. Status Footer Convention
+
+Every project response should end with one short status footer.
+
+Use one status only:
+
+- `To do`: immediate next action;
+- `Waiting`: waiting for validation, input, or external action;
+- `In progress`: task currently being executed;
+- `Done`: step closed.
+
+This convention lets the project resume quickly without rereading the full conversation.
+
 ## Milestone Standard
 
 Use this block when recording a durable milestone:

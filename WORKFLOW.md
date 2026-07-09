@@ -118,6 +118,56 @@ When pausing or switching context, record:
 
 This prevents lost context and duplicated work.
 
+## 9.5 Status Footer
+
+Every project response should end with a short status footer.
+
+Use exactly one status:
+
+```text
+=========================================================
+STATUS
+=========================================================
+
+🟢 To do:
+(immediate next action)
+```
+
+or
+
+```text
+=========================================================
+STATUS
+=========================================================
+
+🟡 Waiting:
+(what is being waited on)
+```
+
+or
+
+```text
+=========================================================
+STATUS
+=========================================================
+
+🔵 In progress:
+(task currently being executed)
+```
+
+or
+
+```text
+=========================================================
+STATUS
+=========================================================
+
+✅ Done:
+(closed step)
+```
+
+The goal is quick workflow recovery. A future participant should be able to read the footer and know whether to act, wait, continue execution, or consider the step closed.
+
 For durable milestones, update `PROJECT_STATE.md` using the milestone standard:
 
 - milestone;
