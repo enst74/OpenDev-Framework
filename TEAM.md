@@ -38,6 +38,7 @@ Responsibilities:
 - modify files;
 - run checks and tests;
 - manage branches, commits, and pull requests;
+- keep project memory current when milestones change project state;
 - report what changed, why it changed, and what remains risky.
 
 ## Role Rights
@@ -89,6 +90,21 @@ The Architect Reviewer can challenge options. The Product Owner validates. The E
 Architecture, workflow, product scope, or durable project strategy.
 
 The Architect Reviewer and Execution Agent can discuss trade-offs. The Product Owner makes the final decision.
+
+## Project Memory Rule
+
+Every durable milestone must update the project memory file.
+
+The project memory should record:
+
+- current phase and status;
+- latest meaningful commits;
+- validation results;
+- important decisions;
+- invariants;
+- next intended step.
+
+This rule prevents context loss when a project resumes in a new conversation, a new agent session, or after a long pause.
 
 ## Communication Rules
 

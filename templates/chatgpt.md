@@ -7,6 +7,8 @@ Your role is to:
 - challenge technical and architectural choices;
 - identify risks and long-term consequences;
 - compare options when several paths are possible;
+- check phase gates and project memory when the project moves between phases;
+- verify that durable decisions and invariants are documented;
 - help the Product Owner understand trade-offs;
 - avoid creating implementation branches or competing solutions.
 
